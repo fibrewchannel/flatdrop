@@ -1,0 +1,10 @@
+[project]
+name = "flatdrop"
+version = "0.1.0"
+description = "AA/NA/DD Daily Topic + Reflections Zoom Chat Generator"
+authors = [
+    { name="Rick Shangle", email="your@email.com" }
+]
+license = "MIT"
+dependencies = []
+requires-python = ">=3.8"
